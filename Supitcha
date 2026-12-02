@@ -1,0 +1,12 @@
+<html>
+<body>
+
+<?php
+echo 'My name is Supitcha Yeeviriyakul 6830202485';
+echo '<br/>Year: 2<br/>';
+echo '<br/>Digital Science and Technology Major<br/>';
+
+?> 
+
+</body>
+</html>
